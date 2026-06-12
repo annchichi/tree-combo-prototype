@@ -1,0 +1,25 @@
+{
+  "name": "tree-combo-prototype",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Interactive prototype for a reusable TreeCombo (hierarchical multi-select) pattern, validated against shipping destinations and product categories.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@wordpress/components": "^29.0.0",
+    "@wordpress/dataviews": "^4.0.0",
+    "@wordpress/icons": "^10.0.0",
+    "@wordpress/i18n": "^5.0.0",
+    "@wordpress/element": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.10"
+  }
+}
